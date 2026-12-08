@@ -23,35 +23,35 @@ const CO = {
 };
 
 const SERVICES = [
-  { slug: "seo-automation", id: "seo", name: "SEO Automation", setup: 299, monthly: 149,
+  { slug: "seo-automation", id: "seo", name: "SEO Automation", setup: 21000, monthly: 10500,
     head: "Be found by more of the right customers.",
     desc: "Improve your online visibility and spend less time on repetitive SEO management.",
     best: "Businesses that want more organic visibility",
     out: ["Better visibility", "Less manual effort", "Clearer insights"],
     benefits: ["Keyword research support", "Content optimization support", "Website SEO analysis", "Performance monitoring", "Reporting and insights"],
     faq: [["How soon will I see results?", "SEO is gradual; we set expectations during onboarding and report progress regularly."], ["Do I need technical knowledge?", "No. You receive clear reports and recommendations."]] },
-  { slug: "email-outreach-automation", id: "email", name: "Email Outreach Automation", setup: 299, monthly: 149,
+  { slug: "email-outreach-automation", id: "email", name: "Email Outreach Automation", setup: 21000, monthly: 10500,
     head: "Reach more potential customers, consistently.",
     desc: "Organized, personalized outreach with consistent follow-ups and clear performance insights.",
     best: "Teams that want steady, organized lead engagement",
     out: ["More conversations", "Consistent follow-ups", "Campaign clarity"],
     benefits: ["Organized outreach management", "Personalized communication", "Consistent follow-ups", "Lead engagement support", "Campaign performance insights"],
     faq: [["Can you guarantee replies?", "No one can. We focus on consistency and quality of outreach."], ["Do I keep control?", "Yes, you approve the approach and messaging."]] },
-  { slug: "social-media-automation", id: "social", name: "Social Media Automation", setup: 299, monthly: 149,
+  { slug: "social-media-automation", id: "social", name: "Social Media Automation", setup: 21000, monthly: 10500,
     head: "A consistent presence, without the daily grind.",
     desc: "Keep your social media organized and consistent while reducing repetitive tasks.",
     best: "Brands that want a steady social presence",
     out: ["Consistent posting", "Time saved", "Performance clarity"],
     benefits: ["Social media management", "Content scheduling", "Publishing consistency", "Account activity management", "Performance tracking"],
     faq: [["Which platforms?", "Tell us your platforms in your enquiry and we will confirm."], ["Can I review posts?", "Yes, review options are part of onboarding."]] },
-  { slug: "social-media-content-automation", id: "content", name: "Social Media Content Automation", setup: 299, monthly: 149,
+  { slug: "social-media-content-automation", id: "content", name: "Social Media Content Automation", setup: 21000, monthly: 10500,
     head: "More content ideas, less blank-page time.",
     desc: "Create, organize, and manage content more efficiently with less manual effort.",
     best: "Creators and brands that need fresh content",
     out: ["Fresh ideas", "Planned calendars", "Content reuse"],
     benefits: ["Content creation assistance", "Captions and content ideas", "Content calendars", "Creative planning", "Content repurposing"],
     faq: [["Is the content on-brand?", "We tailor content to your brand voice during onboarding."], ["Can I edit content?", "Absolutely."]] },
-  { slug: "complete-bundle", id: "bundle", name: "SmallAUTO Complete Bundle", bundle: true, setup: 499, monthly: 349,
+  { slug: "complete-bundle", id: "bundle", name: "SmallAUTO Complete Bundle", bundle: true, setup: 35000, monthly: 24500,
     head: "One solution for multiple areas of your business.",
     desc: "Bring multiple areas of your business together with one comprehensive automation solution.",
     best: "Growing businesses improving several areas at once",
@@ -95,7 +95,7 @@ const GENERAL_FAQ = [
   ["Can you guarantee specific results?", "We work to deliver the outcomes described, but we cannot guarantee specific business results."],
 ];
 
-const money = (n) => "$" + Number(n).toLocaleString("en-US");
+const money = (n) => "PKR " + Number(n).toLocaleString("en-US");
 
 /* ===================== HELPERS ===================== */
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -321,7 +321,7 @@ ${ctaBand()}`,
   pages.push({
     path: "pricing/", nav: "pricing/",
     title: "Pricing | SmallAUTO",
-    desc: "Transparent SmallAUTO pricing: one-time setup plus a monthly fee. Individual services from $149/month, or the Complete Bundle.",
+    desc: "Transparent SmallAUTO pricing: one-time setup plus a monthly fee. Individual services from PKR 10,500/month, or the Complete Bundle.",
     ld: [crumbLd([["Home", ""], ["Pricing", "pricing/"]])],
     body: `${pageHead([["Home", ""], ["Pricing", "pricing/"]], "Pricing", "Each package has a one-time setup fee and a monthly fee. Final pricing, scope and start date are confirmed with you before work begins.")}
 <section class="section" aria-labelledby="cmp-h"><div class="wrap"><h2 class="vh" id="cmp-h">Package comparison</h2>${pricingTable(true)}</div></section>
